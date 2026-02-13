@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Муниса</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Эффект пыльцы в фоне -->
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">Erkinova M</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Главная</a></li>
+                <li><a href="#gallery" class="nav-link">Галерея</a></li>
+                <li><a href="#about" class="nav-link">Обо мне</a></li>
+                <li><a href="#contact" class="nav-link">Контакты</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Главный баннер/герой -->
+    <section id="home" class="hero-section">
+        <div class="hero-background">
+            <img src="/5474659259208372631.jpg" alt="Баннер" class="hero-image" id="heroImage">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Привет!</h1>
+            <p class="hero-subtitle">Добро пожаловать в мою галерею</p>
+        </div>
+    </section>
+
+    <!-- Галерея -->
+    <section id="gallery" class="gallery-section">
+        <div class="section-header">
+            <h2>Мои фото</h2>
+            <p>Нажмите на фото чтобы увеличить</p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- ФОТО (1-16) -->
+            <div class="gallery-item" style="background-image: url('5222228990246984160.jpg')"></div>
+            <div class="gallery-item" style="background-image: url('5222228990246984162.jpg')"></div>
+            <div class="gallery-item" style="background-image: url('5222228990246984163.jpg')"></div>
+            <div class="gallery-item" style="background-image: url('5222228990246984164.jpg')"></div>
+            <div class="gallery-item" style="background-image: url('5222228990246984165.jpg')"></div>
+            <div class="gallery-item" style="background-image: url('5222228990246984166.jpg')"></div>
+            <div class="gallery-item" style="background-image: url('5222228990246984167.jpg')"></div>
+            <div class="gallery-item" style="background-image: url('5222228990246984168.jpg')"></div>
+            <div class="gallery-item" style="background-image: url('5222228990246984169.jpg')"></div>
+            <div class="gallery-item" style="background-image: url('5222228990246984172.jpg')"></div>
+            <div class="gallery-item" style="background-image: url('5222228990246984174.jpg')"></div>
+            <div class="gallery-item" style="background-image: url('5222228990246984176.jpg')"></div>
+            <div class="gallery-item" style="background-image: url('5222228990246984179.jpg')"></div>
+            <div class="gallery-item" style="background-image: url('5222228990246984256.jpg')"></div>
+            
+            <!-- ВИДЕО (1-4) -->
+            <div class="gallery-item video-item" data-type="video">
+                <video preload="metadata">
+                    <source src="IMG_1014.MP4" type="video/mp4">
+                </video>
+                <div class="play-icon">▶</div>
+            </div>
+            <div class="gallery-item video-item" data-type="video">
+                <video preload="metadata">
+                    <source src="IMG_1015.MP4" type="video/mp4">
+                </video>
+                <div class="play-icon">▶</div>
+            </div>
+            <div class="gallery-item video-item" data-type="video">
+                <video preload="metadata">
+                    <source src="IMG_1016.MP4" type="video/mp4">
+                </video>
+                <div class="play-icon">▶</div>
+            </div>
+            <div class="gallery-item video-item" data-type="video">
+                <video preload="metadata">
+                    <source src="IMG_1020.MP4" type="video/mp4">
+                </video>
+                <div class="play-icon">▶</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальное окно для увеличенного фото/видео -->
+    <div class="modal" id="imageModal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-inner">
+                <img id="modalImage" src="" alt="" class="modal-image">
+                <video id="modalVideo" class="modal-video" controls playsinline webkit-playsinline></video>
+            </div>
+        </div>
+    </div>
+
+    <!-- Секция Обо мне -->
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <div class="about-content">
+                <h2>Обо мне</h2>
+                <p>Привет! Я Муниса . Я конечно могу рассказать про себя но глаза мои расскажут вам больше!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="contact-section">
+        <h2>Я в сот сетях!</h2>
+        <p>Я в соцсетях:</p>
+        <div class="contact-links">
+            <a href="https://t.me/monis_kha" target="_blank" class="contact-link">Telegram</a>
+            <a href="https://instagram.com/" target="_blank" class="contact-link">Instagram</a>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <p>&copy; 2026 Еркинова Муниса. </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+
+
+
+
+</body>
+</html>
